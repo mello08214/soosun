@@ -1,0 +1,27 @@
+{
+  "title": "성북동 산책 방탈출",
+  "firebase": { "projectId": "for-soosun", "apiKey": "AIzaSyAYrYeD4NCZ7y4hMRAlD6gv2muQNtO176I" },
+  "salt": "7658855c-61c9-42d6-a297-f40bc63c221f",
+  "teams": [
+    { "no": 1, "code": "team1", "route": ["G", "B", "E", "C", "F", "D", "H", "A", "G_final"] },
+    { "no": 2, "code": "team2", "route": ["G", "D", "C", "E", "A", "H", "B", "F", "G_final"] },
+    { "no": 3, "code": "team3", "route": ["G", "F", "D", "B", "H", "A", "E", "C", "G_final"] },
+    { "no": 4, "code": "team4", "route": ["G", "C", "F", "D", "B", "E", "A", "H", "G_final"] },
+    { "no": 5, "code": "team5", "route": ["G", "E", "H", "A", "D", "F", "C", "B", "G_final"] },
+    { "no": 6, "code": "team6", "route": ["G", "H", "A", "F", "C", "B", "D", "E", "G_final"] },
+    { "no": 7, "code": "team7", "route": ["G", "A", "B", "H", "E", "C", "F", "D", "G_final"] }
+  ],
+  "puzzles": {
+    "A": { "image": "img/A.jpg", "question": "질문에 대한 답을 숫자로 적으세요", "answers": ["616"] },
+    "B": { "image": "img/B.jpg", "question": "질문에 대한 답을 숫자로 적으세요", "answers": ["200"] },
+    "C": { "image": "img/C.jpg", "question": "질문에 대한 답을 분 단위로 적으세요", "answers": ["240", "240분"] },
+    "D": { "image": "img/D.jpg", "question": "질문에 대한 답을 한글로 적으세요", "answers": ["명가"] },
+    "E": { "image": "img/E.jpg", "question": "질문에 대한 답을 숫자로 적으세요", "answers": ["56"] },
+    "F": { "image": "img/F.jpg", "question": "질문에 대한 답을 한자어로 적으세요", "answers": ["반려견"] },
+    "G": { "image": "img/G.jpg", "question": "빈칸에 들어갈 숫자의 합을 순우리말로 쓰세요", "answers": ["열일곱"] },
+    "H": { "image": "img/H.jpg", "question": "질문에 대한 답을 순서대로 적으세요 (□□□□)", "answers": ["1204"] },
+    "G_final": { "image": "img/G_final.jpg", "question": "빈칸의 숫자를 완성하여 비밀번호를 입력하세요", "answers": ["364.127.0.5"] }
+  },
+  "items": ["내", "교", "년", "학", "본", "부", "인", "재"],
+  "finalMessage": "내년 본인 학교 부재"
+}

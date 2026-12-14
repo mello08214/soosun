@@ -1,0 +1,10 @@
+{
+  "name": "성북동 산책 방탈출",
+  "short_name": "방탈출",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1f3a44",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 참가자 기기는 기록을 "추가"만 할 수 있음 (읽기·수정·삭제 불가)
+    // 기록 확인은 Firebase 콘솔에서 → Firestore Database → teams → team1 … → events
+    match /teams/{teamId}/events/{eventId} {
+      allow create: if teamId.matches('team[1-7]')
+        && request.resource.data.keys().hasOnly(['type', 'team', 'mission', 'loc', 'input', 'correct', 'device', 'seq', 'clientTime', 'clientOffsetMs'])
+        && request.resource.data.type in ['login', 'attempt']
+        && request.resource.data.team is int
+        && teamId == 'team' + string(request.resource.data.team)
+        && request.resource.data.device is string && request.resource.data.device.size() <= 40
+        && (request.resource.data.input == null || (request.resource.data.input is string && request.resource.data.input.size() <= 200))
+        && request.resource.data.clientTime is timestamp;
+      allow read, update, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

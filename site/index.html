@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f3a44">
+  <title>성북동 산책 방탈출</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand" id="brand">성북동 산책 방탈출</div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="bottom">
+    <span id="netStatus" class="pill"></span>
+    <span id="syncStatus" class="pill"></span>
+  </footer>
+
+  <div id="zoom" class="zoom" hidden><img alt=""><button class="zoom-close" aria-label="닫기">✕</button></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
